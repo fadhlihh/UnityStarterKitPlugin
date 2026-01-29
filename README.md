@@ -83,5 +83,5 @@ Designed with clean separation of responsibilities and flexible usage for both 2
 ---
 
 ## 📦 Compatibility
-- Unity 2021+
+- Unity 6.0+
 - Supports both **2D and 3D** projects
